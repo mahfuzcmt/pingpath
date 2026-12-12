@@ -6,8 +6,11 @@ import { motion } from "framer-motion";
 import { useLanguage } from "./LanguageContext";
 
 const CONTACT = {
-  hotline: "+880 1999-036999",
-  email: "hello@motolink.com.bd",
+  hotline: "+880 1871-140846",
+  sales: "+880 1805-572705",
+  info: "+880 1911-182004",
+  email: "info@motolinkgps.com",
+  email2: "motolinkgps@gmail.com",
 };
 
 function Logo() {
@@ -98,17 +101,38 @@ export function Footer() {
           <div>
             <h4 className="mb-5 text-sm font-semibold uppercase tracking-wider text-gray-400">{t("footer.contactUs")}</h4>
             <ul className="space-y-3 text-[14px] text-gray-400">
-              <li className="flex items-center gap-2">
-                <Icon path={ICONS.phone} className="h-4 w-4 text-brand-400" />
-                <a href={`tel:${CONTACT.hotline.replace(/[^+\d]/g, "")}`} className="hover:text-brand-400">{CONTACT.hotline}</a>
-              </li>
-              <li className="flex items-center gap-2">
-                <Icon path={ICONS.mail} className="h-4 w-4 text-brand-400" />
-                <a href={`mailto:${CONTACT.email}`} className="hover:text-brand-400">{CONTACT.email}</a>
+              {([
+                ["contact.label.hotline", CONTACT.hotline],
+                ["contact.label.sales", CONTACT.sales],
+                ["contact.label.info", CONTACT.info],
+              ] as const).map(([label, phone]) => (
+                <li key={phone} className="flex items-start gap-2">
+                  <Icon path={ICONS.phone} className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
+                  <span>
+                    <a href={`tel:${phone.replace(/[^+\d]/g, "")}`} className="hover:text-brand-400">{phone}</a>
+                    <span className="block text-xs text-gray-500">{t(label)}</span>
+                  </span>
+                </li>
+              ))}
+              {[CONTACT.email, CONTACT.email2].map((email) => (
+                <li key={email} className="flex items-center gap-2">
+                  <Icon path={ICONS.mail} className="h-4 w-4 shrink-0 text-brand-400" />
+                  <a href={`mailto:${email}`} className="hover:text-brand-400">{email}</a>
+                </li>
+              ))}
+              <li className="flex items-start gap-2">
+                <Icon path={ICONS.map} className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
+                <span>
+                  <span className="block text-xs text-gray-500">{t("contact.dhakaOffice")}</span>
+                  {t("footer.address")}
+                </span>
               </li>
               <li className="flex items-start gap-2">
-                <Icon path={ICONS.map} className="mt-0.5 h-4 w-4 text-brand-400" />
-                <span>{t("footer.address")}</span>
+                <Icon path={ICONS.map} className="mt-0.5 h-4 w-4 shrink-0 text-brand-400" />
+                <span>
+                  <span className="block text-xs text-gray-500">{t("contact.ctgOffice")}</span>
+                  {t("contact.ctgAddress")}
+                </span>
               </li>
             </ul>
             <div className="mt-6">

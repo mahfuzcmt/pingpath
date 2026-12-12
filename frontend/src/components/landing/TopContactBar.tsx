@@ -3,8 +3,8 @@
 import { useLanguage } from "./LanguageContext";
 
 const CONTACT = {
-  phone: "+880 1999-036999",
-  phoneRaw: "+8801999036999",
+  phone: "+880 1871-140846",
+  phoneRaw: "+8801871140846",
 };
 
 export function TopContactBar() {

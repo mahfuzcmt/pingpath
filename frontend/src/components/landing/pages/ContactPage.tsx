@@ -4,8 +4,15 @@ import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { useLanguage } from "../LanguageContext";
 
-const PHONE = "+880 1999-036999";
-const EMAIL = "hello@motolink.com.bd";
+const PHONE = "+880 1871-140846";
+const EMAIL = "info@motolinkgps.com";
+const EMAIL_2 = "motolinkgps@gmail.com";
+const OTHER_PHONES = [
+  { label: "contact.label.sales", phone: "+880 1805-572705" },
+  { label: "contact.label.info", phone: "+880 1911-182004" },
+  { label: "contact.dhakaOffice", phone: "+880 1618-257959" },
+  { label: "contact.dhakaOffice", phone: "+880 9678-771254" },
+];
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -90,9 +97,23 @@ export function ContactPage() {
                     <div>
                       <div className="text-sm font-semibold uppercase tracking-wider text-gray-500">{t("contact.salesSupport")}</div>
                       <div className="mt-1 text-xl font-bold text-gray-900">{PHONE}</div>
-                      <div className="mt-1 text-sm text-gray-500">{t("contact.available")}</div>
+                      <div className="mt-1 text-sm text-gray-500">{t("contact.label.hotline")} · {t("contact.available")}</div>
                     </div>
                   </motion.a>
+
+                  {/* Other numbers */}
+                  <div className="grid gap-3 sm:grid-cols-2">
+                    {OTHER_PHONES.map((p) => (
+                      <a
+                        key={p.phone}
+                        href={`tel:${p.phone.replace(/[^+\d]/g, "")}`}
+                        className="rounded-xl border border-gray-100 bg-gray-50 p-4 transition-all hover:border-brand-100 hover:shadow-md"
+                      >
+                        <div className="text-xs font-semibold uppercase tracking-wider text-gray-500">{t(p.label)}</div>
+                        <div className="mt-1 text-lg font-bold text-gray-900">{p.phone}</div>
+                      </a>
+                    ))}
+                  </div>
 
                   {/* Email */}
                   <motion.a
@@ -106,6 +127,7 @@ export function ContactPage() {
                     <div>
                       <div className="text-sm font-semibold uppercase tracking-wider text-gray-500">{t("contact.email")}</div>
                       <div className="mt-1 text-xl font-bold text-gray-900">{EMAIL}</div>
+                      <div className="mt-1 text-base font-semibold text-gray-700">{EMAIL_2}</div>
                       <div className="mt-1 text-sm text-gray-500">{t("contact.emailResponse")}</div>
                     </div>
                   </motion.a>
@@ -119,8 +141,10 @@ export function ContactPage() {
                       <Icon path={ICONS.map} className="h-6 w-6" />
                     </div>
                     <div>
-                      <div className="text-sm font-semibold uppercase tracking-wider text-gray-500">{t("contact.office")}</div>
+                      <div className="text-sm font-semibold uppercase tracking-wider text-gray-500">{t("contact.dhakaOffice")}</div>
                       <div className="mt-1 text-xl font-bold text-gray-900">{t("footer.address")}</div>
+                      <div className="mt-4 text-sm font-semibold uppercase tracking-wider text-gray-500">{t("contact.ctgOffice")}</div>
+                      <div className="mt-1 text-xl font-bold text-gray-900">{t("contact.ctgAddress")}</div>
                       <div className="mt-1 text-sm text-gray-500">{t("contact.visitDemo")}</div>
                     </div>
                   </motion.div>
@@ -230,7 +254,7 @@ export function ContactPage() {
           <AnimatedSection>
             <motion.div variants={fadeInUp} className="overflow-hidden rounded-2xl shadow-lg">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.8982253779893!2d90.37568847607619!3d23.751006588731426!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b33cffc3fb%3A0x4a826f475fd312af!2sDhanmondi%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1691234567890!5m2!1sen!2sbd"
+                src="https://www.google.com/maps?q=Ring+Road,+Mohammadpur,+Dhaka&output=embed"
                 width="100%"
                 height="400"
                 style={{ border: 0 }}

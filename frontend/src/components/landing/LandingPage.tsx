@@ -8,8 +8,8 @@ import { useState } from "react";
    ──────────────────────────────────────────────────────────────── */
 
 const CONTACT = {
-  hotline: "+880 1999-036999",
-  email: "hello@motolink.com.bd",
+  hotline: "+880 1871-140846",
+  email: "info@motolinkgps.com",
   address: "Dhaka, Bangladesh",
 };
 
@@ -375,14 +375,14 @@ function Solutions() {
 const PLANS = [
   {
     name: "Basic",
-    price: "৳200",
+    price: "৳300",
     highlight: false,
     tagline: "For individual owners",
     features: ["Real-time live tracking", "90-day route history & replay", "Mobile app (Android & iOS)", "Ignition & power-cut alarms", "bKash / Nagad renewal"],
   },
   {
     name: "Pro",
-    price: "৳350",
+    price: "৳400",
     highlight: true,
     tagline: "For small fleets",
     features: ["Everything in Basic", "Geofence zones & alerts", "Remote engine lock (fuel cut)", "Overspeed & driver behavior alerts", "Daily & monthly PDF/Excel reports"],

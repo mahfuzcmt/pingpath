@@ -643,7 +643,7 @@ const STRINGS = {
   "mkt.pricing.billed": { en: "Billed monthly", bn: "মাসিক বিল" },
 
   "mkt.pricing.basic.title": { en: "Basic", bn: "বেসিক" },
-  "mkt.pricing.basic.price": { en: "৳200", bn: "৳২০০" },
+  "mkt.pricing.basic.price": { en: "৳300", bn: "৳৩০০" },
   "mkt.pricing.basic.desc": { en: "Essential tracking for personal vehicles and small fleets", bn: "ব্যক্তিগত যানবাহন এবং ছোট ফ্লিটের জন্য প্রয়োজনীয় ট্র্যাকিং" },
   "mkt.pricing.basic.f1": { en: "Real-time GPS tracking", bn: "রিয়েল-টাইম GPS ট্র্যাকিং" },
   "mkt.pricing.basic.f2": { en: "30-day route history", bn: "৩০ দিনের রুট ইতিহাস" },
@@ -652,7 +652,7 @@ const STRINGS = {
   "mkt.pricing.basic.f5": { en: "SMS notifications (10/month)", bn: "SMS নোটিফিকেশন (১০/মাস)" },
 
   "mkt.pricing.pro.title": { en: "Pro", bn: "প্রো" },
-  "mkt.pricing.pro.price": { en: "৳350", bn: "৳৩৫০" },
+  "mkt.pricing.pro.price": { en: "৳400", bn: "৳৪০০" },
   "mkt.pricing.pro.desc": { en: "Advanced features for growing businesses", bn: "বর্ধনশীল ব্যবসার জন্য উন্নত ফিচার" },
   "mkt.pricing.pro.badge": { en: "Most Popular", bn: "সবচেয়ে জনপ্রিয়" },
   "mkt.pricing.pro.f1": { en: "Everything in Basic, plus:", bn: "বেসিকের সব কিছু, সাথে:" },
@@ -747,7 +747,7 @@ const STRINGS = {
   "mkt.faq.q1": { en: "How does GPS tracking work?", bn: "GPS ট্র্যাকিং কীভাবে কাজ করে?" },
   "mkt.faq.a1": { en: "A small GPS device is installed in your vehicle. It sends location data via cellular network to our servers, and you can view it on our web dashboard or mobile app in real-time.", bn: "আপনার যানবাহনে একটি ছোট GPS ডিভাইস ইনস্টল করা হয়। এটি সেলুলার নেটওয়ার্কের মাধ্যমে আমাদের সার্ভারে লোকেশন ডেটা পাঠায়, এবং আপনি রিয়েল-টাইমে আমাদের ওয়েব ড্যাশবোর্ড বা মোবাইল অ্যাপে এটি দেখতে পারেন।" },
   "mkt.faq.q2": { en: "Is there a monthly fee?", bn: "মাসিক ফি আছে কি?" },
-  "mkt.faq.a2": { en: "Yes, tracking service requires a monthly subscription starting at ৳200/month per vehicle. The hardware is a one-time purchase.", bn: "হ্যাঁ, ট্র্যাকিং সার্ভিসে প্রতি যানবাহনে ৳২০০/মাস থেকে শুরু করে মাসিক সাবস্ক্রিপশন প্রয়োজন। হার্ডওয়্যার এককালীন ক্রয়।" },
+  "mkt.faq.a2": { en: "Yes, tracking service requires a monthly subscription starting at ৳300/month per vehicle. The hardware is a one-time purchase.", bn: "হ্যাঁ, ট্র্যাকিং সার্ভিসে প্রতি যানবাহনে ৳৩০০/মাস থেকে শুরু করে মাসিক সাবস্ক্রিপশন প্রয়োজন। হার্ডওয়্যার এককালীন ক্রয়।" },
   "mkt.faq.q3": { en: "Who installs the GPS device?", bn: "GPS ডিভাইস কে ইনস্টল করে?" },
   "mkt.faq.a3": { en: "Our trained technicians will install the device at your location in Dhaka, or you can bring your vehicle to our office. Installation takes about 30-45 minutes.", bn: "আমাদের প্রশিক্ষিত টেকনিশিয়ানরা ঢাকায় আপনার লোকেশনে ডিভাইস ইনস্টল করবেন, অথবা আপনি আপনার যানবাহন আমাদের অফিসে আনতে পারেন। ইনস্টলেশনে প্রায় ৩০-৪৫ মিনিট লাগে।" },
   "mkt.faq.q4": { en: "What if the device stops working?", bn: "ডিভাইস কাজ করা বন্ধ করলে কী হবে?" },

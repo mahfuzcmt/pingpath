@@ -5,7 +5,7 @@ import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { useLanguage } from "../LanguageContext";
 
-const PHONE = "+880 1999-036999";
+const PHONE = "+880 1871-140846";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -47,7 +47,7 @@ export function PricingPage() {
   const plans = [
     {
       nameKey: "pricing.basic",
-      price: lang === "bn" ? "৳২০০" : "৳200",
+      price: lang === "bn" ? "৳৩০০" : "৳300",
       taglineKey: "plan.basic.tagline",
       featureKeys: [
         "plan.feature.realtime",
@@ -61,7 +61,7 @@ export function PricingPage() {
     },
     {
       nameKey: "pricing.pro",
-      price: lang === "bn" ? "৳৩৫০" : "৳350",
+      price: lang === "bn" ? "৳৪০০" : "৳400",
       taglineKey: "plan.pro.tagline",
       featureKeys: [
         "plan.feature.everything",
@@ -202,7 +202,7 @@ export function PricingPage() {
             <motion.div variants={fadeInUp} className="mt-12 overflow-hidden rounded-2xl bg-gray-50 shadow-sm">
               <div className="p-8 text-center">
                 <p className="text-lg text-gray-600 mb-4">
-                  {t("device.startFrom")} <span className="font-bold text-gray-900">{lang === "bn" ? "৳২,৮০০" : "৳2,800"}</span> {t("device.depending")}
+                  {t("device.startFrom")} <span className="font-bold text-gray-900">{lang === "bn" ? "৳৪,৫০০" : "৳4,500"}</span> {t("device.depending")}
                 </p>
                 <a
                   href={`tel:${PHONE.replace(/[^+\d]/g, "")}`}

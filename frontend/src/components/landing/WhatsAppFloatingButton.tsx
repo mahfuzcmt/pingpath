@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { useLanguage } from "./LanguageContext";
 
 const CONTACT = {
-  phoneRaw: "+8801999036999",
+  phoneRaw: "+8801871140846",
 };
 
 export function WhatsAppFloatingButton() {

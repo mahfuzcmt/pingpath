@@ -11,10 +11,10 @@ import { motion, useInView } from "framer-motion";
    ──────────────────────────────────────────────────────────────── */
 
 const CONTACT = {
-  hotline: "+880 1999-036999",
-  sales: "+880 1999-036999",
-  email: "hello@motolink.com.bd",
-  address: "House 12, Road 5, Dhanmondi, Dhaka 1205",
+  hotline: "+880 1871-140846",
+  sales: "+880 1871-140846",
+  email: "info@motolinkgps.com",
+  address: "House 16/9, Ring Road (1st floor), Mohammadpur, Dhaka",
 };
 
 const NAV_LINKS = [
@@ -580,8 +580,8 @@ function SolutionsSection() {
 /* ── Pricing Section ───────────────────────────────────────────── */
 
 const PLANS = [
-  { name: "Basic", price: "৳200", tagline: "Individual vehicle owners", features: ["Real-time GPS tracking", "90-day trip history", "Mobile app access", "Basic SMS alerts", "Email support"], highlight: false },
-  { name: "Pro", price: "৳350", tagline: "Small fleets (5-20 vehicles)", features: ["Everything in Basic", "Unlimited geofences", "Remote engine lock", "Driver behavior reports", "Priority phone support", "Fuel monitoring"], highlight: true },
+  { name: "Basic", price: "৳300", tagline: "Individual vehicle owners", features: ["Real-time GPS tracking", "90-day trip history", "Mobile app access", "Basic SMS alerts", "Email support"], highlight: false },
+  { name: "Pro", price: "৳400", tagline: "Small fleets (5-20 vehicles)", features: ["Everything in Basic", "Unlimited geofences", "Remote engine lock", "Driver behavior reports", "Priority phone support", "Fuel monitoring"], highlight: true },
   { name: "Enterprise", price: "৳500", tagline: "Large corporate fleets", features: ["Everything in Pro", "Multi-user access", "API integration", "Custom reports", "White-label option", "Dedicated account manager"], highlight: false },
 ];
 
@@ -590,7 +590,7 @@ function PricingSection() {
     <section id="pricing" className="scroll-mt-20 bg-gray-50 py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <AnimatedSection>
-          <SectionHeading eyebrow="Pricing" title="Simple, Transparent Pricing" subtitle="GPS device from ৳2,800. Monthly subscription includes platform access, SIM data, and 24/7 support." />
+          <SectionHeading eyebrow="Pricing" title="Simple, Transparent Pricing" subtitle="GPS device from ৳4,500. Monthly subscription includes platform access, SIM data, and 24/7 support." />
           <div className="grid gap-8 lg:grid-cols-3">
             {PLANS.map((p) => (
               <motion.div
